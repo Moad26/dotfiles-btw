@@ -2,7 +2,6 @@ require("mini.icons").setup()
 require("mini.ai").setup()
 require("mini.surround").setup()
 require("mini.pairs").setup()
-require("mini.statusline").setup()
 
 local miniclue = require("mini.clue")
 miniclue.setup({

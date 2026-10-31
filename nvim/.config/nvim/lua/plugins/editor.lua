@@ -1,5 +1,26 @@
 require("oil").setup({ view_options = { show_hidden = true } })
 require("gitsigns").setup({})
+require("slimline").setup({
+	style = "fg",
+	bold = true,
+	configs = {
+		path = {
+			hl = {
+				primary = "Label",
+			},
+		},
+		git = {
+			hl = {
+				primary = "Function",
+			},
+		},
+		filetype_lsp = {
+			hl = {
+				primary = "String",
+			},
+		},
+	},
+})
 
 local map = vim.keymap.set
 local gitsigns = require("gitsigns")

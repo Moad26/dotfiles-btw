@@ -231,11 +231,15 @@
 
   fonts.packages = with pkgs; [
     nerd-fonts.jetbrains-mono
-    nerd-fonts.iosevka
+    nerd-fonts.iosevka-term
+    nerd-fonts._3270
+    nerd-fonts.terminess-ttf
+    nerd-fonts.caskaydia-mono
+    nerd-fonts.hurmit
     noto-fonts
     noto-fonts-color-emoji
-
   ];
+
   services.resolved.enable = true;
   services.tailscale.useRoutingFeatures = "client";
   networking.firewall.checkReversePath = "loose";

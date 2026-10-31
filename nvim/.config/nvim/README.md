@@ -10,8 +10,8 @@ Launch Neovim from the project's direnv/devenv shell so it inherits its tools.
 - Blink completion, friendly-snippets using native `vim.snippet`, and lazydev.
   Blink uses its Lua matcher, avoiding a downloaded native binary on NixOS.
 - Markdown dictionary completion uses `blink-cmp-dictionary` after two characters.
-  Word lists come from `dictionary/*.dict`, with one word per line.
-  `eng.dict` is ready; the current `fr.dict` contains a README and needs a real word list.
+  Word lists are `dictionary/eng.dict` and `dictionary/fr.dict`, with one word per line.
+  The French list comes from [OpenLexicon's Gutenberg word list](https://github.com/chrplr/openlexicon/tree/master/datasets-info/Liste-de-mots-francais-Gutenberg).
 - Tree-sitter highlighting, indentation, and native folds. Missing supported
   parsers install on filetype detection; parser errors remain visible.
 - Conform with the existing format-on-save pipelines: Python Ruff fixes/imports/

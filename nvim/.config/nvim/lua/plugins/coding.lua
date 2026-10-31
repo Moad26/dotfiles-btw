@@ -19,8 +19,10 @@ require("blink.cmp").setup({
 				module = "blink-cmp-dictionary",
 				min_keyword_length = 2,
 				opts = {
-					-- Directory discovery only reads .txt; our dictionaries use .dict.
-					dictionary_files = vim.fn.glob(vim.fn.stdpath("config") .. "/dictionary/*.dict", false, true),
+					dictionary_files = {
+						vim.fn.stdpath("config") .. "/dictionary/eng.dict",
+						vim.fn.stdpath("config") .. "/dictionary/fr.dict",
+					},
 				},
 			},
 		},

@@ -25,4 +25,6 @@ vim.pack.add({
 	"https://github.com/christoomey/vim-tmux-navigator",
 	"https://github.com/folke/ts-comments.nvim",
 	"https://github.com/benomahony/uv.nvim",
+	"https://github.com/sschleemilch/slimline.nvim",
+	"https://github.com/MeanderingProgrammer/render-markdown.nvim",
 })
