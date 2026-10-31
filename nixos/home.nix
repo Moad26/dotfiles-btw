@@ -262,6 +262,7 @@ in
       # nrs = "sudo nixos-rebuild switch --flake ~/dotfiles/nixos#legion";
       nrs = "nh os switch";
       cb = "cliphist list | fzf | cliphist decode | wl-copy";
+      fnt = "fc-list : family | sort -u | grep Nerd";
     };
     functions.dt = ''
       cp -n ~/dotfiles/nixos/templates/devenv/$argv[1]/devenv.{nix,yaml} .
