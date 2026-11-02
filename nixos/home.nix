@@ -242,6 +242,12 @@ in
     ];
     extraConfig = builtins.readFile ../tmux/.config/tmux/tmux.conf;
   };
+
+  programs.claude-code = {
+    enable = true;
+    package = pkgs-unstable.claude-code;
+  };
+
   programs.fish = {
     enable = true;
     interactiveShellInit = ''
