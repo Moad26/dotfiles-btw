@@ -210,6 +210,10 @@
       "rev": "a488957d803943a4201ac3b774913fcafa9e6b3a",
       "src": "https://github.com/olivercederborg/poimandres.nvim"
     },
+    "posterpole.nvim": {
+      "rev": "56df340ec5100e0a527bf1d361e81e3080d66f2f",
+      "src": "https://github.com/ilof2/posterpole.nvim"
+    },
     "rasmus.nvim": {
       "rev": "49f7ee7bf3eb00db52c77f84b15bc69f318bafc1",
       "src": "https://github.com/kvrohit/rasmus.nvim"

@@ -50,6 +50,7 @@ vim.pack.add({
 	"https://github.com/Aejkatappaja/cendre",
 	"https://github.com/roobert/palette.nvim",
 	"https://github.com/kdheepak/monochrome.nvim",
+	"https://github.com/ilof2/posterpole.nvim",
 })
 
 vim.g.nightflyItalics = true
