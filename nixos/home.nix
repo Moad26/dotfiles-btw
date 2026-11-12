@@ -131,6 +131,7 @@ in
       vlc
       firefox
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+      easyeffects
       inputs.helium-flake.packages.${pkgs.stdenv.hostPlatform.system}.default
       pkgs-unstable.godot
 
