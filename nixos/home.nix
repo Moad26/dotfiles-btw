@@ -134,6 +134,7 @@ in
       easyeffects
       inputs.helium-flake.packages.${pkgs.stdenv.hostPlatform.system}.default
       pkgs-unstable.godot
+      vmware-workstation
 
       proton-vpn
       vesktop
