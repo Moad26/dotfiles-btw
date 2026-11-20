@@ -50,14 +50,14 @@
 
   "cpu": {
     "interval": 5,
-    "format": "CPU {usage}%",
+    "format": "C {usage}%",
     "states": { "warning": 70, "critical": 90 },
     "on-click": "foot btop",
   },
 
   "memory": {
     "interval": 5,
-    "format": "MEM {percentage}%",
+    "format": "M {percentage}%",
     "states": { "warning": 70, "critical": 90 },
     "tooltip-format": "{used:0.1f}GiB / {total:0.1f}GiB",
     "on-click": "foot btop",
@@ -65,7 +65,7 @@
 
   "backlight": {
     "device": "intel_backlight",
-    "format": "BRT {percent}%",
+    "format": "B {percent}%",
     "on-scroll-up": "brightnessctl -d intel_backlight set 5%+",
     "on-scroll-down": "brightnessctl -d intel_backlight set 5%-",
     "interval": 1,
@@ -73,7 +73,7 @@
   },
 
   "pulseaudio": {
-    "format": "VOL {volume}%",
+    "format": "V {volume}%",
     "format-muted": "MUTED",
     "scroll-step": 5,
     "tooltip-format": "{desc}\n{volume}%",
@@ -94,7 +94,7 @@
 
   "network": {
     "interval": 5,
-    "format-wifi": "WIFI {signalStrength}%",
+    "format-wifi": "WF {signalStrength}%",
     "format-ethernet": "ETH",
     "format-disconnected": "OFFLINE",
     "tooltip-format-wifi": "{essid} ({frequency} GHz)\n⇣{bandwidthDownBytes}  ⇡{bandwidthUpBytes}\nIP: {ipaddr}",
@@ -118,7 +118,7 @@
 
   "clock": {
     "interval": 1,
-    "format": "{:%Y-%m-%d  %H:%M}",
+    "format": "{:%m-%d  %H:%M}",
     "tooltip": false,
   },
 }

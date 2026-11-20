@@ -128,6 +128,16 @@
   };
   virtualisation.docker.enable = true;
   virtualisation.docker.enableOnBoot = false;
+  virtualisation.libvirtd = {
+    enable = true;
+    qemu = {
+      package = pkgs.qemu_kvm;
+      runAsRoot = false;
+      swtpm.enable = true;
+    };
+  };
+  virtualisation.spiceUSBRedirection.enable = true;
+  programs.virt-manager.enable = true;
 
   hardware.nvidia-container-toolkit.enable = true;
 
@@ -146,6 +156,7 @@
       "docker"
       "video"
       "input"
+      "libvirtd"
     ];
     shell = pkgs.fish;
     packages = with pkgs; [
