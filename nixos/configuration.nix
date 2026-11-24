@@ -78,6 +78,10 @@
       xdg-desktop-portal-gnome
       xdg-desktop-portal-gtk
     ];
+    wlr.settings.screencast = {
+      chooser_type = "simple";
+      chooser_cmd = "${pkgs.slurp}/bin/slurp -f %o -or";
+    };
   };
 
   programs.nix-ld = {
