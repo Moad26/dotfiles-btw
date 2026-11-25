@@ -84,6 +84,15 @@
     };
   };
 
+  programs.sonora = {
+    enable = true;
+    settings = {
+      provider = "youtube";
+      gapless = true;
+      appearance.theme = "dark";
+    };
+  };
+
   programs.nix-ld = {
     enable = true;
     libraries = with pkgs; [
@@ -228,11 +237,13 @@
         "https://nix-community.cachix.org"
         "https://cache.nixos-cuda.org"
         "https://devenv.cachix.org"
+        "https://sonora.cachix.org"
       ];
       extra-trusted-public-keys = [
         "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
         "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
         "devenv.cachix.org-1:w1cLUi8dv3hnoSPGAuibQv+f9TZLr6cv/Hm9XgU50cw="
+        "sonora.cachix.org-1:qbPeDsvZPbwUWHpQS5Oe0bjz5oHAVscHem+MCzwrc9Q="
       ];
 
     };
