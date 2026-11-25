@@ -84,15 +84,6 @@
     };
   };
 
-  programs.sonora = {
-    enable = true;
-    settings = {
-      provider = "youtube";
-      gapless = true;
-      appearance.theme = "dark";
-    };
-  };
-
   programs.nix-ld = {
     enable = true;
     libraries = with pkgs; [
