@@ -44,6 +44,7 @@ let
     mango = "mango/.config/mango";
     qt6ct = "qt6ct/.config/qt6ct";
     helix = "helix/.config/helix";
+    fsel = "fsel/.config/fsel";
     "starship.toml" = "starship/.config/starship/starship.toml";
 
   };
