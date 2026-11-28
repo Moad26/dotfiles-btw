@@ -21,7 +21,7 @@
       inputs.nixpkgs.follows = "nixpkgs"; # single nixpkgs, not two copies
     };
     limusic = {
-      url = "github.com:SimoHypers/limusic";
+      url = "github:SimoHypers/limusic";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     sonora = {
