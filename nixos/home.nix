@@ -136,6 +136,7 @@ in
       inputs.helium-flake.packages.${pkgs.stdenv.hostPlatform.system}.default
       pkgs-unstable.godot
       inputs.sonora.packages.${pkgs.stdenv.hostPlatform.system}.default
+      inputs.limusic.packages.${pkgs.stdenv.hostPlatform.system}.default
 
       proton-vpn
       vesktop
