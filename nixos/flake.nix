@@ -20,10 +20,6 @@
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs"; # single nixpkgs, not two copies
     };
-    limusic = {
-      url = "github:SimoHypers/limusic";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
     sonora = {
       url = "github:sonorahq/sonora/stable";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
