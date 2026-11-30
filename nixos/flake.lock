@@ -486,6 +486,7 @@
         "otter-launcher": "otter-launcher",
         "sonora": "sonora",
         "waybar": "waybar",
+        "ytm-rs": "ytm-rs",
         "zen-browser": "zen-browser"
       }
     },
@@ -686,6 +687,26 @@
       "original": {
         "owner": "Alexays",
         "repo": "Waybar",
+        "type": "github"
+      }
+    },
+    "ytm-rs": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs-unstable"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795998789,
+        "narHash": "sha256-jlHv/CH00RNrSJ4wnOuGid5NcctRhf1EIdRNr8e0l04=",
+        "owner": "grapedjuice",
+        "repo": "ytm-rs",
+        "rev": "36fce0220f93b44c2faa0b5a9e34e61fe7b191fa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "grapedjuice",
+        "repo": "ytm-rs",
         "type": "github"
       }
     },

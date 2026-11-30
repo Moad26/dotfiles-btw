@@ -137,9 +137,9 @@ in
       pkgs-unstable.godot
       inputs.sonora.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
+      pkgs-unstable.vesktop
 
       proton-vpn
-      vesktop
       qbittorrent
       tauon
       mpv
