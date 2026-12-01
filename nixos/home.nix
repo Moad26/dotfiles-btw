@@ -138,6 +138,7 @@ in
       inputs.sonora.packages.${pkgs.stdenv.hostPlatform.system}.default
       inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
       pkgs-unstable.vesktop
+      pkgs-unstable.t3code
 
       proton-vpn
       qbittorrent
