@@ -139,7 +139,7 @@ in
       inputs.ytm-rs.packages.${pkgs.stdenv.hostPlatform.system}.default
       pkgs-unstable.vesktop
 
-      proton-vpn
+      pkgs-unstable.proton-vpn
       qbittorrent
       tauon
       mpv
