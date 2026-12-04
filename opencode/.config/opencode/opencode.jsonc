@@ -4,7 +4,7 @@
     "@dietrichgebert/ponytail",
     "@tarquinen/opencode-dcp",
     "opencode-snip",
-    "@simonwjackson/opencode-direnv",
+    "@madsoftwaredev/opencode-direnv",
     "@atonev/opencode-short-term-memory",
   ],
 }
