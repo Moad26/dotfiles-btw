@@ -86,6 +86,7 @@ in
       wl-clipboard
       inputs.otter-launcher.packages.${pkgs.stdenv.hostPlatform.system}.default
       pkgs-unstable.opencode
+      pkgs-unstable.opencode-desktop
       snip # for opencode
       unrar
       (nvtopPackages.nvidia.override { intel = true; })
