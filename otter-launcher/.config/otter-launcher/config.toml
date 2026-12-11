@@ -83,6 +83,7 @@ with_argument = true
 description = "power menu with fzf"
 prefix = "p"
 cmd = """
+printf '\\033[<u' > /dev/tty
 power() {
 if [[ -n $1 ]]; then
 case $1 in
